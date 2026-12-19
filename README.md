@@ -1,5 +1,7 @@
 # Nocturne
 
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF6433?logo=kofi&logoColor=white)](https://ko-fi.com/sergiogimenez)
+
 Android-first prototype for recording overnight breathing audio, aligning it with Garmin
 signals, detecting low-audio respiratory-event candidates, and reviewing evidence on one
 timeline.
